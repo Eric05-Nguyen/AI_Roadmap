@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/ #   "/" dùng để bỏ qua thư mục và tất cả nội dung bên trong nó
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables
+.env # biến môi trường . Ví dụ : API key
+.env.local
+
+# PyCharm
+.idea/ # đây là thư mục cấu hình pycharm
+
+# OS files
+.DS_Store
+Thumbs.db
+
+#
+# /  = thư mục
+# *  = bất kỳ tên gì
+# #  = ghi chú
+# [] = chọn một trong các ký tự bên trong
+#
